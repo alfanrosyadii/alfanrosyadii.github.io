@@ -3,27 +3,27 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Alfan Rosyadi — IT Infrastructure and IT Support professional based in Indonesia." />
-    <meta name="theme-color" content="#0b1324" />
+    <meta name="description" content="Alfan Rosyadi — IT Infrastructure and IT Support based in Indonesia." />
+    <meta name="theme-color" content="#050a07" />
     <title>Alfan Rosyadi | IT Infrastructure &amp; IT Support</title>
 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-eOJMYsd53ii+sc/oB/c5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6" crossorigin="anonymous" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-eOJMYsd53ii+scO/bJGFsiCZc+5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6" crossorigin="anonymous" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body id="home">
     <nav class="navbar navbar-expand-lg navbar-dark fixed-top site-nav">
       <div class="container">
-        <a class="navbar-brand fw-semibold" href="#home">Alfan Rosyadi<span class="brand-dot">.</span></a>
+        <a class="navbar-brand fw-semibold" href="#home">Alfan Rosyadi<span class="brand-dot">_</span></a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
           <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="navbarNav">
           <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
             <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Expertise</a></li>
             <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-            <li class="nav-item ms-lg-2"><a class="btn btn-sm btn-outline-light rounded-pill px-3" href="mailto:alfanrosyadi30@gmail.com">Let’s talk</a></li>
+            <li class="nav-item ms-lg-2"><a class="btn btn-sm btn-matrix rounded-pill px-3" href="mailto:alfanrosyadi30@gmail.com">Let’s talk</a></li>
           </ul>
         </div>
       </div>
@@ -31,49 +31,53 @@
 
     <main>
       <section class="hero-section" aria-labelledby="hero-title">
+        <canvas id="matrix-canvas" class="matrix-canvas" aria-hidden="true"></canvas>
+        <div class="hero-shade" aria-hidden="true"></div>
         <div class="container hero-container">
           <div class="row align-items-center gy-5">
             <div class="col-lg-7">
               <p class="eyebrow"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i> BASED IN INDONESIA</p>
               <h1 id="hero-title">Alfan Rosyadi</h1>
               <p class="hero-role">IT Infrastructure <span>&amp;</span> IT Support</p>
-              <p class="hero-copy">I help keep technology running smoothly and make it easier for people to get the support they need.</p>
-              <div class="d-flex flex-wrap gap-3 mt-4">
-                <a class="btn btn-accent rounded-pill px-4 py-2" href="#skills">Explore my skills <i class="bi bi-arrow-down ms-1" aria-hidden="true"></i></a>
+              <p class="hero-copy">Keeping technology dependable and helping people solve everyday IT problems.</p>
+              <div class="d-flex flex-wrap gap-3 mt-4 hero-actions">
+                <a class="btn btn-matrix rounded-pill px-4 py-2" href="#skills">Explore my expertise <i class="bi bi-arrow-down ms-1" aria-hidden="true"></i></a>
                 <a class="btn btn-outline-light rounded-pill px-4 py-2" href="mailto:alfanrosyadi30@gmail.com"><i class="bi bi-envelope me-2" aria-hidden="true"></i>Contact me</a>
               </div>
-              <div class="hero-tags" aria-label="Professional focus">
-                <span>Infrastructure</span><span>IT Support</span><span>Troubleshooting</span>
+              <div class="hero-tags" aria-label="Areas of support">
+                <span><i class="bi bi-hdd-network" aria-hidden="true"></i> Servers</span>
+                <span><i class="bi bi-wifi" aria-hidden="true"></i> Network devices</span>
+                <span><i class="bi bi-camera-video" aria-hidden="true"></i> CCTV</span>
               </div>
             </div>
             <div class="col-lg-5 text-center">
               <div class="portrait-frame">
                 <img src="img/alfan.jpeg" alt="Portrait of Alfan Rosyadi" class="hero-portrait" />
-                <span class="portrait-icon" aria-hidden="true"><i class="bi bi-hdd-network-fill"></i></span>
+                <span class="portrait-icon" aria-hidden="true"><i class="bi bi-hdd-stack-fill"></i></span>
               </div>
             </div>
           </div>
         </div>
-        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="hero-bottom-fade" aria-hidden="true"></div>
       </section>
 
       <section id="about" class="section-pad about-section">
         <div class="container">
           <div class="section-heading text-center">
             <p class="section-kicker">A LITTLE ABOUT ME</p>
-            <h2>People-first support.<br class="d-none d-md-block" /> Reliable IT operations.</h2>
+            <h2>Reliable systems.<br class="d-none d-md-block" /> Helpful support.</h2>
           </div>
           <div class="row justify-content-center g-4 mt-2">
             <div class="col-lg-5">
               <article class="about-card h-100">
                 <span class="language-label">ENGLISH</span>
-                <p>I work across IT infrastructure and user support. I enjoy troubleshooting technical issues, explaining solutions clearly, and helping day-to-day operations run smoothly.</p>
+                <p>I’m Alfan Rosyadi, based in Indonesia. My work focuses on IT infrastructure and user support. I enjoy troubleshooting technical issues, explaining solutions clearly, and helping day-to-day operations run smoothly.</p>
               </article>
             </div>
             <div class="col-lg-5">
               <article class="about-card h-100">
                 <span class="language-label">BAHASA INDONESIA</span>
-                <p>Saya berfokus pada dukungan infrastruktur TI dan pengguna. Saya senang membantu mengatasi kendala teknis, menjelaskan solusi dengan jelas, dan mendukung kelancaran operasional sehari-hari.</p>
+                <p>Saya Alfan Rosyadi, berdomisili di Indonesia. Fokus saya adalah infrastruktur TI dan dukungan pengguna. Saya senang menangani kendala teknis, menjelaskan solusi dengan jelas, dan membantu operasional sehari-hari berjalan lancar.</p>
               </article>
             </div>
           </div>
@@ -83,39 +87,49 @@
       <section id="skills" class="section-pad skills-section">
         <div class="container">
           <div class="section-heading text-center">
-            <p class="section-kicker">HOW I CAN HELP</p>
-            <h2>Skills &amp; focus areas</h2>
-            <p class="section-intro">Practical support for people, devices, and everyday IT operations.</p>
+            <p class="section-kicker">IT INFRASTRUCTURE &amp; IT SUPPORT</p>
+            <h2>Areas I can support</h2>
+            <p class="section-intro">Practical help for users, computers, infrastructure, and connected devices.</p>
           </div>
           <div class="row g-4 mt-3">
-            <div class="col-md-4">
+            <div class="col-md-6 col-lg-4">
+              <article class="skill-card h-100">
+                <div class="skill-icon"><i class="bi bi-hdd-stack" aria-hidden="true"></i></div>
+                <h3>Servers &amp; Infrastructure</h3>
+                <p>Support for server environments and day-to-day infrastructure operations, with attention to reliable service.</p>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4">
               <article class="skill-card h-100">
                 <div class="skill-icon"><i class="bi bi-hdd-network" aria-hidden="true"></i></div>
-                <h3>IT Infrastructure</h3>
-                <p>Supporting dependable infrastructure operations and helping maintain a smooth technology environment.</p>
+                <h3>Network Devices</h3>
+                <p>Support and troubleshooting for network equipment and connectivity issues.</p>
               </article>
             </div>
-            <div class="col-md-4">
+            <div class="col-md-6 col-lg-4">
+              <article class="skill-card h-100">
+                <div class="skill-icon"><i class="bi bi-laptop" aria-hidden="true"></i></div>
+                <h3>Computers &amp; Hardware</h3>
+                <p>Computer and peripheral setup, maintenance, and hardware or software troubleshooting.</p>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <article class="skill-card h-100">
+                <div class="skill-icon"><i class="bi bi-camera-video" aria-hidden="true"></i></div>
+                <h3>CCTV Systems</h3>
+                <p>Support for CCTV devices, connected equipment, and common operational issues.</p>
+              </article>
+            </div>
+            <div class="col-md-6 col-lg-4">
               <article class="skill-card h-100">
                 <div class="skill-icon"><i class="bi bi-headset" aria-hidden="true"></i></div>
-                <h3>IT Support</h3>
-                <p>Assisting users with day-to-day technical needs and helping them get back to work.</p>
-              </article>
-            </div>
-            <div class="col-md-4">
-              <article class="skill-card h-100">
-                <div class="skill-icon"><i class="bi bi-tools" aria-hidden="true"></i></div>
-                <h3>Troubleshooting</h3>
-                <p>Investigating hardware and software issues and communicating practical next steps.</p>
+                <h3>User &amp; IT Support</h3>
+                <p>Friendly, practical assistance that helps users resolve technical issues and get back to work.</p>
               </article>
             </div>
           </div>
-          <div class="additional-skills text-center">
-            <h3>Additional technical skills</h3>
-            <p>Technologies also listed in my web and app development background:</p>
-            <div class="skill-pills" aria-label="Additional technical skills">
-              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Java</span><span>Kotlin</span><span>Flutter</span><span>Android Studio</span>
-            </div>
+          <div class="expertise-note text-center">
+            <span class="status-dot" aria-hidden="true"></span> Focused on dependable service and clear communication
           </div>
         </div>
       </section>
@@ -126,7 +140,7 @@
             <div class="col-lg-5">
               <p class="section-kicker">GET IN TOUCH</p>
               <h2>Let’s connect</h2>
-              <p class="contact-copy">Have a question or want to discuss an opportunity? Send me a message or reach out directly.</p>
+              <p class="contact-copy">Have a question or want to discuss an IT support opportunity? Send me a message or reach out directly.</p>
               <a class="contact-link" href="mailto:alfanrosyadi30@gmail.com"><i class="bi bi-envelope-fill" aria-hidden="true"></i> alfanrosyadi30@gmail.com</a>
               <div class="social-links mt-4">
                 <a href="https://github.com/alfanrosyadii" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
@@ -149,8 +163,8 @@
                     <label for="pesan" class="form-label">Message</label>
                     <textarea class="form-control" id="pesan" rows="4" name="pesan" required></textarea>
                   </div>
-                  <button type="submit" class="btn btn-accent rounded-pill px-4 btn-kirim"><i class="bi bi-send me-2" aria-hidden="true"></i>Send message</button>
-                  <button class="btn btn-accent rounded-pill px-4 btn-loading d-none" type="button" disabled>
+                  <button type="submit" class="btn btn-matrix rounded-pill px-4 btn-kirim"><i class="bi bi-envelope me-2" aria-hidden="true"></i>Send message</button>
+                  <button class="btn btn-matrix rounded-pill px-4 btn-loading d-none" type="button" disabled>
                     <span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span>Sending...
                   </button>
                 </form>
@@ -164,7 +178,7 @@
     <footer class="site-footer">
       <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
         <p class="mb-0">© <span id="current-year">2026</span> Alfan Rosyadi</p>
-        <p class="mb-0">Built with care <i class="bi bi-heart-fill" aria-hidden="true"></i></p>
+        <p class="mb-0">IT Infrastructure <span class="footer-dot">•</span> IT Support</p>
       </div>
     </footer>
 
@@ -202,6 +216,53 @@
             btnKirim.classList.remove('d-none')
           })
       })
+
+      const matrixCanvas = document.querySelector('#matrix-canvas')
+      const matrixContext = matrixCanvas.getContext('2d')
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+
+      if (matrixContext && !reducedMotion) {
+        const glyphs = '01アイウエオカキクケコサシスセソタチツテトナニヌネノハヒフヘホマミムメモヤユヨラリルレロワ';
+        const fontSize = 17
+        let canvasWidth = 0
+        let canvasHeight = 0
+        let columns = 0
+        let drops = []
+        let lastFrame = 0
+
+        const resizeMatrix = () => {
+          const bounds = matrixCanvas.getBoundingClientRect()
+          const pixelRatio = Math.min(window.devicePixelRatio || 1, 2)
+          canvasWidth = bounds.width
+          canvasHeight = bounds.height
+          matrixCanvas.width = Math.round(canvasWidth * pixelRatio)
+          matrixCanvas.height = Math.round(canvasHeight * pixelRatio)
+          matrixContext.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0)
+          columns = Math.ceil(canvasWidth / fontSize)
+          drops = Array.from({ length: columns }, () => Math.random() * -28)
+        }
+
+        const drawMatrix = timestamp => {
+          if (timestamp - lastFrame > 72) {
+            lastFrame = timestamp
+            matrixContext.fillStyle = 'rgba(2, 8, 5, 0.12)'
+            matrixContext.fillRect(0, 0, canvasWidth, canvasHeight)
+            matrixContext.font = `${fontSize}px monospace`
+
+            drops.forEach((drop, index) => {
+              const glyph = glyphs[Math.floor(Math.random() * glyphs.length)]
+              matrixContext.fillStyle = Math.random() > 0.985 ? '#dcffe8' : 'rgba(73, 255, 139, 0.72)'
+              matrixContext.fillText(glyph, index * fontSize, drop * fontSize)
+              drops[index] = drop * fontSize > canvasHeight && Math.random() > 0.975 ? 0 : drop + 0.72
+            })
+          }
+          window.requestAnimationFrame(drawMatrix)
+        }
+
+        resizeMatrix()
+        window.addEventListener('resize', resizeMatrix, { passive: true })
+        window.requestAnimationFrame(drawMatrix)
+      }
     </script>
   </body>
 </html>
