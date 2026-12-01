@@ -1,199 +1,173 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <!-- Required meta tags -->
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Alfan Rosyadi — IT Infrastructure and IT Support professional based in Indonesia." />
+    <meta name="theme-color" content="#0b1324" />
+    <title>Alfan Rosyadi | IT Infrastructure &amp; IT Support</title>
 
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-eOJMYsd53ii+scO/bJGFsiCZc+5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6" crossorigin="anonymous" />
-
-    <!-- Boostrap Icons -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css">
-
-    <!-- My CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-eOJMYsd53ii+sc/oB/c5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6" crossorigin="anonymous" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" />
     <link rel="stylesheet" href="style.css" />
-
-    <title>Alfan Rosyadi | Profile</title>
   </head>
   <body id="home">
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-info shadow-sm fixed-top">
-      <div class="container-fluid">
-        <a class="navbar-brand" href="#">Alfan Rosyadi</a>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top site-nav">
+      <div class="container">
+        <a class="navbar-brand fw-semibold" href="#home">Alfan Rosyadi<span class="brand-dot">.</span></a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
           <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="navbarNav">
-          <ul class="navbar-nav ms-auto">
-            <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="#home">Home</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#about">About Me</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#projects">My Skill</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#contact">Contact Me</a>
-            </li>
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            <li class="nav-item ms-lg-2"><a class="btn btn-sm btn-outline-light rounded-pill px-3" href="mailto:alfanrosyadi30@gmail.com">Let’s talk</a></li>
           </ul>
         </div>
       </div>
     </nav>
-    <!-- akhir Navbar -->
-    <!-- Jumbotron -->
-    <section class="jumbotron text-center">
-      <img src="img/alfan.jpeg" alt="Alfan Rosyadi" width="200" class="rounded-circle img-thumbnail" />
-      <h1 class="display-4">Alfan Rosyadi</h1>
-      <p class="lead">Fullstack Developer</p>
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
-        <path
-          fill="#ffffff"
-          fill-opacity="1"
-          d="M0,0L17.1,32C34.3,64,69,128,103,133.3C137.1,139,171,85,206,106.7C240,128,274,224,309,234.7C342.9,245,377,171,411,138.7C445.7,107,480,117,514,154.7C548.6,192,583,256,617,250.7C651.4,245,686,171,720,122.7C754.3,75,789,53,823,90.7C857.1,128,891,224,926,234.7C960,245,994,171,1029,133.3C1062.9,96,1097,96,1131,122.7C1165.7,149,1200,203,1234,229.3C1268.6,256,1303,256,1337,245.3C1371.4,235,1406,213,1423,202.7L1440,192L1440,320L1422.9,320C1405.7,320,1371,320,1337,320C1302.9,320,1269,320,1234,320C1200,320,1166,320,1131,320C1097.1,320,1063,320,1029,320C994.3,320,960,320,926,320C891.4,320,857,320,823,320C788.6,320,754,320,720,320C685.7,320,651,320,617,320C582.9,320,549,320,514,320C480,320,446,320,411,320C377.1,320,343,320,309,320C274.3,320,240,320,206,320C171.4,320,137,320,103,320C68.6,320,34,320,17,320L0,320Z"
-        ></path>
-      </svg>
-    </section>
-    <!-- Akhir Jumbotron -->
-    <!-- About -->
-    <section id="about">
-      <div class="container">
-        <div class="row text-center mb-3">
-          <div class="col">
-            <h2>About Me</h2>
-            <p class=" fs-5">I like code and enjoy bringing ideas</p>
+
+    <main>
+      <section class="hero-section" aria-labelledby="hero-title">
+        <div class="container hero-container">
+          <div class="row align-items-center gy-5">
+            <div class="col-lg-7">
+              <p class="eyebrow"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i> BASED IN INDONESIA</p>
+              <h1 id="hero-title">Alfan Rosyadi</h1>
+              <p class="hero-role">IT Infrastructure <span>&amp;</span> IT Support</p>
+              <p class="hero-copy">I help keep technology running smoothly and make it easier for people to get the support they need.</p>
+              <div class="d-flex flex-wrap gap-3 mt-4">
+                <a class="btn btn-accent rounded-pill px-4 py-2" href="#skills">Explore my skills <i class="bi bi-arrow-down ms-1" aria-hidden="true"></i></a>
+                <a class="btn btn-outline-light rounded-pill px-4 py-2" href="mailto:alfanrosyadi30@gmail.com"><i class="bi bi-envelope me-2" aria-hidden="true"></i>Contact me</a>
+              </div>
+              <div class="hero-tags" aria-label="Professional focus">
+                <span>Infrastructure</span><span>IT Support</span><span>Troubleshooting</span>
+              </div>
+            </div>
+            <div class="col-lg-5 text-center">
+              <div class="portrait-frame">
+                <img src="img/alfan.jpeg" alt="Portrait of Alfan Rosyadi" class="hero-portrait" />
+                <span class="portrait-icon" aria-hidden="true"><i class="bi bi-hdd-network-fill"></i></span>
+              </div>
+            </div>
           </div>
         </div>
-        <div class="row justify-content-center fs-5 text-center">
-          <div class="col-md-4">
-            <p>I am an enthusiastic, selft-motivated, reliable, responsible and hard working person. I am a mature team worker and adaptable to all challenging situation. I am able to work well both in a team enviroment as well as using own initiative. I am able to work well under pressure and adhere to strict deadlines.</p>
+        <div class="hero-glow" aria-hidden="true"></div>
+      </section>
+
+      <section id="about" class="section-pad about-section">
+        <div class="container">
+          <div class="section-heading text-center">
+            <p class="section-kicker">A LITTLE ABOUT ME</p>
+            <h2>People-first support.<br class="d-none d-md-block" /> Reliable IT operations.</h2>
           </div>
-          <div class="col-md-4">
-            <p>Saya adalah orang yang antusias, memotivasi diri sendiri, dapat diandalkan, bertanggung jawab, dan pekerja keras. Saya seorang pekerja tim yang matang dan mudah beradaptasi dengan semua situasi yang menantang. Saya dapat bekerja dengan baik baik dalam lingkungan tim maupun menggunakan inisiatif sendiri. Saya bisa bekerja dengan baik di bawah tekanan dan mematuhi tenggat waktu yang ketat.</p>
+          <div class="row justify-content-center g-4 mt-2">
+            <div class="col-lg-5">
+              <article class="about-card h-100">
+                <span class="language-label">ENGLISH</span>
+                <p>I work across IT infrastructure and user support. I enjoy troubleshooting technical issues, explaining solutions clearly, and helping day-to-day operations run smoothly.</p>
+              </article>
+            </div>
+            <div class="col-lg-5">
+              <article class="about-card h-100">
+                <span class="language-label">BAHASA INDONESIA</span>
+                <p>Saya berfokus pada dukungan infrastruktur TI dan pengguna. Saya senang membantu mengatasi kendala teknis, menjelaskan solusi dengan jelas, dan mendukung kelancaran operasional sehari-hari.</p>
+              </article>
+            </div>
           </div>
         </div>
+      </section>
+
+      <section id="skills" class="section-pad skills-section">
+        <div class="container">
+          <div class="section-heading text-center">
+            <p class="section-kicker">HOW I CAN HELP</p>
+            <h2>Skills &amp; focus areas</h2>
+            <p class="section-intro">Practical support for people, devices, and everyday IT operations.</p>
+          </div>
+          <div class="row g-4 mt-3">
+            <div class="col-md-4">
+              <article class="skill-card h-100">
+                <div class="skill-icon"><i class="bi bi-hdd-network" aria-hidden="true"></i></div>
+                <h3>IT Infrastructure</h3>
+                <p>Supporting dependable infrastructure operations and helping maintain a smooth technology environment.</p>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="skill-card h-100">
+                <div class="skill-icon"><i class="bi bi-headset" aria-hidden="true"></i></div>
+                <h3>IT Support</h3>
+                <p>Assisting users with day-to-day technical needs and helping them get back to work.</p>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="skill-card h-100">
+                <div class="skill-icon"><i class="bi bi-tools" aria-hidden="true"></i></div>
+                <h3>Troubleshooting</h3>
+                <p>Investigating hardware and software issues and communicating practical next steps.</p>
+              </article>
+            </div>
+          </div>
+          <div class="additional-skills text-center">
+            <h3>Additional technical skills</h3>
+            <p>Technologies also listed in my web and app development background:</p>
+            <div class="skill-pills" aria-label="Additional technical skills">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Java</span><span>Kotlin</span><span>Flutter</span><span>Android Studio</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact-section section-pad">
+        <div class="container">
+          <div class="row align-items-start g-5">
+            <div class="col-lg-5">
+              <p class="section-kicker">GET IN TOUCH</p>
+              <h2>Let’s connect</h2>
+              <p class="contact-copy">Have a question or want to discuss an opportunity? Send me a message or reach out directly.</p>
+              <a class="contact-link" href="mailto:alfanrosyadi30@gmail.com"><i class="bi bi-envelope-fill" aria-hidden="true"></i> alfanrosyadi30@gmail.com</a>
+              <div class="social-links mt-4">
+                <a href="https://github.com/alfanrosyadii" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
+                <a href="https://www.instagram.com/alfan_rosyadi30/" target="_blank" rel="noreferrer" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+              </div>
+            </div>
+            <div class="col-lg-7">
+              <div class="contact-form-card">
+                <div class="alert alert-success d-none my-alert" role="status"></div>
+                <form name="contac-form">
+                  <div class="mb-3">
+                    <label for="name" class="form-label">Your name</label>
+                    <input type="text" class="form-control" id="name" name="nama" autocomplete="name" required />
+                  </div>
+                  <div class="mb-3">
+                    <label for="email" class="form-label">Email address</label>
+                    <input type="email" class="form-control" id="email" name="email" autocomplete="email" required />
+                  </div>
+                  <div class="mb-3">
+                    <label for="pesan" class="form-label">Message</label>
+                    <textarea class="form-control" id="pesan" rows="4" name="pesan" required></textarea>
+                  </div>
+                  <button type="submit" class="btn btn-accent rounded-pill px-4 btn-kirim"><i class="bi bi-send me-2" aria-hidden="true"></i>Send message</button>
+                  <button class="btn btn-accent rounded-pill px-4 btn-loading d-none" type="button" disabled>
+                    <span class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span>Sending...
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+        <p class="mb-0">© <span id="current-year">2026</span> Alfan Rosyadi</p>
+        <p class="mb-0">Built with care <i class="bi bi-heart-fill" aria-hidden="true"></i></p>
       </div>
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="#66ffff" fill-opacity="1" d="M0,160L18.5,133.3C36.9,107,74,53,111,69.3C147.7,85,185,171,222,192C258.5,213,295,171,332,170.7C369.2,171,406,213,443,240C480,267,517,277,554,256C590.8,235,628,181,665,165.3C701.5,149,738,171,775,165.3C812.3,160,849,128,886,144C923.1,160,960,224,997,240C1033.8,256,1071,224,1108,229.3C1144.6,235,1182,277,1218,266.7C1255.4,256,1292,192,1329,165.3C1366.2,139,1403,149,1422,154.7L1440,160L1440,320L1421.5,320C1403.1,320,1366,320,1329,320C1292.3,320,1255,320,1218,320C1181.5,320,1145,320,1108,320C1070.8,320,1034,320,997,320C960,320,923,320,886,320C849.2,320,812,320,775,320C738.5,320,702,320,665,320C627.7,320,591,320,554,320C516.9,320,480,320,443,320C406.2,320,369,320,332,320C295.4,320,258,320,222,320C184.6,320,148,320,111,320C73.8,320,37,320,18,320L0,320Z"></path></svg>
-    </section>
-    <!-- Akhir About -->
-    <!-- Projects -->
-    <section id="projects">
-      <div class="container">
-        <div class="row text-center mb-3">
-          <div class="col">
-            <h2>My Skill</h2>
-            <p class=" fs-5">I am Coding with Kotlin, Java, Flutter, Html, Css, JS, And Android Studio</p>
-          </div>
-        </div>
-        <div class="row justify-content-center">
-          <div class="col-md-4 mb-3">
-            <div class="card">
-              <img src="img/Projects/gambar1.jpeg" class="card-img-top" alt="Projects 1" />
-              <div class="card-body">
-                <div class="progress">
-                  <div class="progress-bar progress-bar-striped progress-bar-animated bg-success" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" style="width: 85%">85%</div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 mb-3">
-            <div class="card">
-              <img src="img/Projects/gambar2.jpeg" class="card-img-top" alt="Projects 2" />
-              <div class="card-body">
-                <div class="progress">
-                  <div class="progress-bar progress-bar-striped progress-bar-animated bg-info" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" style="width: 90%">90%</div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 mb-3">
-            <div class="card">
-              <img src="img/Projects/gambar3.jpeg" class="card-img-top" alt="Projects 3" />
-              <div class="card-body">
-                <div class="progress">
-                  <div class="progress-bar progress-bar-striped progress-bar-animated bg-warning" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 60%">60%</div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 mb-3">
-            <div class="card">
-              <img src="img/Projects/gambar4.jpeg" class="card-img-top" alt="Projects 4" />
-              <div class="card-body">
-                <div class="progress">
-                  <div class="progress-bar progress-bar-striped progress-bar-animated bg-info" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100" style="width: 100%">100%</div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 mb-3">
-            <div class="card">
-              <img src="img/Projects/gambar5.jpeg" class="card-img-top" alt="Projects 5" />
-              <div class="card-body">
-                <div class="progress">
-                  <div class="progress-bar progress-bar-striped progress-bar-animated bg-danger" role="progressbar" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" style="width: 50%">50%</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
-        <path
-          fill="#ffffff"
-          fill-opacity="1"
-          d="M0,96L16,96C32,96,64,96,96,117.3C128,139,160,181,192,181.3C224,181,256,139,288,106.7C320,75,352,53,384,90.7C416,128,448,224,480,234.7C512,245,544,171,576,117.3C608,64,640,32,672,21.3C704,11,736,21,768,53.3C800,85,832,139,864,165.3C896,192,928,192,960,165.3C992,139,1024,85,1056,101.3C1088,117,1120,203,1152,202.7C1184,203,1216,117,1248,101.3C1280,85,1312,139,1344,165.3C1376,192,1408,192,1424,192L1440,192L1440,320L1424,320C1408,320,1376,320,1344,320C1312,320,1280,320,1248,320C1216,320,1184,320,1152,320C1120,320,1088,320,1056,320C1024,320,992,320,960,320C928,320,896,320,864,320C832,320,800,320,768,320C736,320,704,320,672,320C640,320,608,320,576,320C544,320,512,320,480,320C448,320,416,320,384,320C352,320,320,320,288,320C256,320,224,320,192,320C160,320,128,320,96,320C64,320,32,320,16,320L0,320Z"
-        ></path>
-      </svg>
-    </section>
-    <!-- Akhir Project -->
-    <!-- Contact -->
-    <section id="contact">
-      <div class="container">
-        <div class="row text-center mb-3">
-          <div class="col">
-            <h2>Contact Me</h2>
-            <p class=" fs-5">Interested in working together and discuss a project?</p>
-          </div>
-        </div>
-        <div class="row justify-content-center">
-          <div class="col-md-6">
-            <div class="alert alert-primary alert-dismissible fade show d-none my-alert" role="alert">
-              <strong>Terima Kasih!</strong> Pesan anda sudah kami terima.
-              <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
-            </div>
-            <form name="contac-form">
-              <div class="mb-3">
-                <label for="name" class="form-label">Name</label>
-                <input type="text" class="form-control" id="name" aria-describedby="name" name="nama" />
-              </div>
-              <div class="mb-3">
-                <label for="email class="form-label">Email</label>
-                <input type="email" class="form-control" id="email" aria-describedby="email" name="email"/>
-              </div>
-              <div class="mb-3">
-                <label for="pesan" class="form-label">Message</label>
-                <textarea class="form-control" id="pesan" rows="3" name="pesan"></textarea>
-              </div>
-              <button type="submit" class="btn btn-primary btn-kirim">Kirim</button>
-              <button class="btn btn-primary btn-loading d-none" type="button" disabled>
-                <span class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></span>
-                Loading...
-              </button>
-            </form>
-          </div>
-        </div>
-      </div>
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="#0dcaf0" fill-opacity="1" d="M0,192L48,170.7C96,149,192,107,288,96C384,85,480,107,576,138.7C672,171,768,213,864,240C960,267,1056,277,1152,256C1248,235,1344,181,1392,154.7L1440,128L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>
-     </section>
-    <!-- Akhir Contact -->
-    <!-- Footer -->
-    <footer class="bg-info text-white text-center pb-5">
-      <p>Created with <i class="bi bi-heart-fill text-danger"></i> by <a href="https://www.instagram.com/alfan_rosyadi30/" class="text-white fw-bold">Alfan Rosyadi</a></p>
     </footer>
-    <!-- Akhir Footer -->
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/js/bootstrap.bundle.min.js" integrity="sha384-JEW9xMcG8R+pH31jmWH6WWP0WintQrMb4s7ZOdauHnUtxwoG2vI5DkLtS3qm9Ekf" crossorigin="anonymous"></script>
     <script>
       const scriptURL = 'https://script.google.com/macros/s/AKfycbxa6T-Df--Cr6XoG65CSiqaNAFjHIHmqzu6Snuk30N7z2PGe19NwXkDSeZTfE80yiKD0w/exec'
@@ -202,24 +176,31 @@
       const btnLoading = document.querySelector('.btn-loading')
       const myAlert = document.querySelector('.my-alert')
 
+      document.querySelector('#current-year').textContent = new Date().getFullYear()
+
       form.addEventListener('submit', e => {
         e.preventDefault()
-        //ketika tombol kirim di klik
-        //tampilkan loading, hilangkan tombol kirim
-        btnLoading.classList.toggle('d-none')
-        btnKirim.classList.toggle('d-none')
-        fetch(scriptURL, { method: 'POST', body: new FormData(form)})
-          .then(response => {
-            //tampilkan kirim, hilangkan tombol loading
-            btnLoading.classList.toggle('d-none')
-            btnKirim.classList.toggle('d-none')
-            //tampilkan alert
-            myAlert.classList.toggle('d-none')
-            //reset form
+        btnKirim.classList.add('d-none')
+        btnLoading.classList.remove('d-none')
+        myAlert.classList.add('d-none')
+
+        fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+          .then(() => {
+            myAlert.textContent = 'Thank you! Your message has been sent.'
+            myAlert.classList.remove('d-none')
             form.reset()
-            console.log('Success!', response)
           })
-          .catch(error => console.error('Error!', error.message))
+          .catch(error => {
+            console.error('Error sending message:', error.message)
+            myAlert.textContent = 'Sorry, your message could not be sent. Please email me directly.'
+            myAlert.classList.remove('d-none')
+            myAlert.classList.remove('alert-success')
+            myAlert.classList.add('alert-danger')
+          })
+          .finally(() => {
+            btnLoading.classList.add('d-none')
+            btnKirim.classList.remove('d-none')
+          })
       })
     </script>
   </body>
